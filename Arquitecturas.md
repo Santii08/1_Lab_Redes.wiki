@@ -1,1 +1,4 @@
-Arquitectura
+### Tolerancia a Fallas
+
+
+### Estabilidad
