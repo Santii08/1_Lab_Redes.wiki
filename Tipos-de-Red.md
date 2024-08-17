@@ -16,3 +16,5 @@ Por otro lado, en cuanto a la segunda, una red WLAN es aquella que incluye dispo
 ## REFERENCIAS
 
 “¿Qué tipos de redes informáticas existen? | tokioschool.com”. Tokio School. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.tokioschool.com/noticias/tipos-redes-informaticas/
+
+K. Ortega. “¿Cuáles son los tipos de redes de computadoras? - Saint Leo University”. Saint Leo University. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://worldcampus.saintleo.edu/blog/cuales-son-los-tipos-de-redes-de-computadoras
