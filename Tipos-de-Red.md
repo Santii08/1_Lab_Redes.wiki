@@ -1,12 +1,12 @@
-Podemos evidenciar el uso de 3 redes, desde lo menos amplio hasta lo mas amplio, sin embargo estamos hablando de una red WAN ( Wide Area Network) que permite que todos los dispostivos se conecten de forma remota entre si, atravez de una gran red para comunicarse incluso cuando estan a kilometros de distancia, en este entre el servidor y la casa de la familia Perez, ya que el servidor esta ubicado en una ubicacion remota con respecto a la conexion de la casa de la familia Perez.
+Podemos identificar el uso de 3 redes, desde las mas limitadas hasta las mas amplias. Sin embargo, la red mas amplia de la que hablamos es una red WAN ( Wide Area Network), que permite la conexión remota entre dispositivos a través de grandes distancias, incluso de varios kilómetros. En este contexto, la WAN conecta el servidor de Disney Plus, ubicado en una ubicación remota, con la casa de la familia Pérez.
 
-Dentro de la casa de la familia Perez, estaríamos tratando con dos tipos de redes, LAN(Local Area Network) y WLAN (Wireless Local Area Network). 
+Dentro de la casa de la familia Pérez, estamos tratando con dos tipos de redes, LAN(Local Area Network) y WLAN (Wireless Local Area Network). 
 
-En cuanto a la primera, una red LAN abarca los dispotivos conectados por cable, como el unico PC que evidenciamos conectado al Wireless Router. 
+En cuanto a la primera, una red LAN abarca los dispositivos conectados por cable, como el único PC que evidenciamos conectado al Wireless Router. 
 
 ### ![image](https://github.com/user-attachments/assets/7f78ee23-8554-4cb9-aaef-2d5cdff75956)
 
-Por otro lado, en cuanto a la segunda, una red WLAN es aquella que incluye dispositivos conectados de forma inalámbrica a través de un Router inalámbrico, que es así, como todas los smartphones y laptops están conectados dentro de la casa Pérez.
+Por otro lado, en cuanto a la segunda, una red WLAN es aquella que incluye dispositivos conectados de forma inalámbrica a través de un Wireless Router. Este es el caso de todos los smartphones y laptops dentro de la casa de la familia Pérez.
 
 ### ![image](https://github.com/user-attachments/assets/2470f96d-7324-4b51-bfb0-69cb80736ccf)
 
