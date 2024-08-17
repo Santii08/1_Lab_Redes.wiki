@@ -1,4 +1,4 @@
-### ¿Nos encontramos frente a una red peer to peer o cliente-servidor?
+## ¿Nos encontramos frente a una red peer to peer o cliente-servidor?
 
 En una red peer-to-peer (P2P), no podremos encontrar un servidor central con toda la información, por lo contrario, cada dispositivo conectado acuta como cliente y servidor a la vez, compartiendo información y servicios entre ellos. Mientas que en la red cliente-servidor, toda la información esta centralizada en el servidor, el cual se vuelve el responsable de gestionar y distribuir los recursos a los clientes, que no son mas que cada uno de los dispositivos conectados al servidor realizando diferentes peticiones.
 
