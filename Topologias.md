@@ -3,5 +3,5 @@ La implementación de la solución acordada entre los integrantes del equipo deb
 
 ## El objetivo
 
-
+Repasando el objetivo de la implementación, se busca que varios dispositivos en una red local (LAN) se conecten con un servidor fuera de la red
 
