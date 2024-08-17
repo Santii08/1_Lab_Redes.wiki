@@ -19,3 +19,12 @@ Primero tenemos que saber que existen 4 tipos de servidores DNS, el DNS recursiv
 # ![image](https://github.com/user-attachments/assets/651f8338-e1a2-4162-8e7d-4d8eb8276bcf)
 # ![image](https://github.com/user-attachments/assets/19f273cc-4b72-4dcf-bf50-eb9d964cf3cb)
 
+## DCHP (Dynamic Host Configuration Protocol)
+
+Todos los dispositivos conectados a una red necesitan tener de una IP para poder comunicarse entre ellos, es así que surgen dos maneras para adquirir esta IP, de manera estática o de manera dinámica con DCHP. En el pasado, las IP se manejaban de manera estática, lo que significaba configurar manualmente una dirección IP para cada dispositivo. Sin embargo, en una red empresarial con miles de dispositivos, esto resultaba ser una tarea extremadamente extenuante. Así surgió DCHP, que permite la asignación automática de IP a los dispositivos dentro de una red LAN O WLAN. Normalmente, un router actúa como servidor DHCP que es proporcionado por la operadora de internet. Estas direcciones IP suelen expirar después de un cierto tiempo (lease time), lo que implica que no son fijas, debido a que pueden haber cambios de dispositivos dentro de la red por distintas razones. Sin embargo es posible reservar algunas IP para ciertos dispositivos específicos, como impresoras, utilizando su dirección física MAC.
+
+En nuestro caso, el router que maneja las IP de los dispositivos conectados a la red de la casa Perez, esta configurado con DCHP, por lo que asignara a cada dispositivo una IP de manera dinámica.
+
+Por otro lado la relación que hay entre el DCHP del router y servidor externo Disney + , es que el router es un cliente DCHP en su interfaz WAN, por lo tanto obtendrá una configuración para entrar a el host del server.
+
+![image](https://github.com/user-attachments/assets/b37f2d37-ca64-4d70-a2c3-90ebd4331112)
