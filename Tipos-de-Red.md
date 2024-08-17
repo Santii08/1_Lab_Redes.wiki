@@ -13,3 +13,6 @@ Por otro lado, en cuanto a la segunda, una red WLAN es aquella que incluye dispo
 
 ### ![image](https://github.com/user-attachments/assets/2470f96d-7324-4b51-bfb0-69cb80736ccf)
 
+## REFERENCIAS
+
+“¿Qué tipos de redes informáticas existen? | tokioschool.com”. Tokio School. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.tokioschool.com/noticias/tipos-redes-informaticas/
