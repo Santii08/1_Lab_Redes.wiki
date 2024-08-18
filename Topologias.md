@@ -3,5 +3,12 @@ La implementación de la solución acordada entre los integrantes del equipo deb
 
 ## El objetivo
 
-Repasando el objetivo de la implementación, se busca que varios dispositivos en una red local (LAN) se conecten con un servidor fuera de la red
+Repasando el objetivo de la implementación, se busca que varios dispositivos en una red local (LAN) se conecten con un servidor fuera de la red, siendo esta una prioridad. La cualidad de la comunicación de datos entre los dispositivos resulta ser una fin fuera del objetivo propuesto en el reto. Si bien esta cualidad es propia de las redes informáticas en general, es este caso resulta ser de prioridad secundaria pero que se podría llegar a implementar en futuras mejoras.
+
+## El modelo
+El reto propuesto responde al modelo cliente-servidor. Este sencillo modelo consiste de manera general en una máquina (cliente) que realiza una solicitud (query) a otra máquina (Servidor) y este devuelve una respuesta (response). Tanto la solicitud como la respuesta viajan a través de la red Internet. La siguiente imagen ilustra el modelo de forma sencilla
+
+![Modelo cliente-servidor](https://upload.wikimedia.org/wikipedia/commons/9/9a/Modelo_Cliente-Servidor.png)
+
+## Implementación y costo
 
