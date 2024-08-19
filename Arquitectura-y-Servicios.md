@@ -1,4 +1,4 @@
-# ARQUITECTURA
+# Arquitectura
 
 ## ¿Nos encontramos frente a una red peer to peer o cliente-servidor?
 
@@ -6,7 +6,7 @@ En una red peer-to-peer (P2P), no podremos encontrar un servidor central con tod
 
 Teniendo la anterior información en cuenta, y viendo nuestras conexiones desde la vista lógica de Cisco Packet Tracer y el funcionamiento de nuestra red, podemos concluir en que la arquitectura presente es cliente-servidor, debido a que la familia Pérez o cualquier otra familia, desde su hogar realiza una petición en el navegador del dispositivo que este utilizando, y el servidor de Disney que puede estar en cualquier parte del mundo responde sus peticiones, otorgando así todos los recursos al cliente.
 
-# SERVICIOS
+# Servicios
 
 ## DNS (Domain name system)
 
@@ -30,7 +30,7 @@ Por otro lado la relación que hay entre el DCHP del router y servidor externo D
 ![image](https://github.com/user-attachments/assets/b37f2d37-ca64-4d70-a2c3-90ebd4331112)
 
 
-## REFERENCIAS
+## Referencias
 
 [1] “¿Qué es un servidor DNS? | IBM”. IBM - United States. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.ibm.com/es-es/topics/dns-server
 
