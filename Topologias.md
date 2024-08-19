@@ -13,9 +13,12 @@ fuente: YurikaH, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, 
 
 ## Implementación y costo
 
-Más allá de que la solución propuesta funcione, se debe tener en cuenta el costo (que asume el cliente) que implicaría la implementación, uso y mantenimiento de la red. Si hipotéticamente se utilizara una topología de red en malla, esta podría cumplir la tarea de comunicación de datos entre dispositivos y también con el servidor en otra red, no obstante, el costo de implementar esta topología implicaría un alto costo de instalación y posterior mantenimiento[ref].Otras topología usadas en antaño, como la conexión en bus resultaban ineficientes para el objetivo propuesto en este reto, por lo que fueron descartadas.
+Más allá de que la solución propuesta funcione, se debe tener en cuenta el costo (que asume el cliente) que implicaría la implementación, uso y mantenimiento de la red. Si hipotéticamente se utilizara una topología de red en malla, esta podría cumplir la tarea de comunicación de datos entre dispositivos y también con el servidor en otra red, no obstante, el costo de implementar esta topología implicaría un alto costo de instalación y posterior mantenimiento[1].Otras topología usadas en antaño, como la conexión en bus resultaban ineficientes para el objetivo propuesto en este reto, por lo que fueron descartadas.
 
-Finalmente la topología que resultaba adecuada para la red era la conexión en estrella. Esta topología resulta ser altamente rentable a las demás por la cantidad de conexiones reducidas al número de dispositivos conectados, además de que las fallas pueden ser identificadas fácilmente, lo que representa menor costo de mantenimiento[ref].
+Finalmente la topología que resultaba adecuada para la red era la conexión en estrella. Esta topología resulta ser altamente rentable a las demás por la cantidad de conexiones reducidas al número de dispositivos conectados, además de que las fallas pueden ser identificadas fácilmente, lo que representa menor costo de mantenimiento[1].
 
 ![Topología en estrella](https://github.com/user-attachments/assets/b38a8a0a-75dd-4f3c-951b-59e49acd4a7c)
+
+## Referencias
+[1] “¿Qué son las topologías de red y cuál es su clasificación?” axessnet. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://axessnet.com/topologias-de-red/
 
