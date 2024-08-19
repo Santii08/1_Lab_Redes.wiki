@@ -10,7 +10,7 @@ Teniendo la anterior información en cuenta, y viendo nuestras conexiones desde 
 
 ## DNS (Domain name system)
 
-El DNS se encarga de traducir un dominio a una dirección IP, de lo contrario tendríamos que aprendernos una dirección IP necesaria para acceder a cada pagina, y es mas sencillo para el usuario-cliente saber su dominio. 
+El DNS se encarga de traducir un dominio a una dirección IP, de lo contrario tendríamos que aprendernos una dirección IP necesaria para acceder a cada pagina, y es mas sencillo para el usuario-cliente saber su dominio. [1] [3]
 
 ### ¿Pero como funciona todo esto?
 
@@ -21,7 +21,7 @@ Primero tenemos que saber que existen 4 tipos de servidores DNS, el DNS recursiv
 
 ## DCHP (Dynamic Host Configuration Protocol)
 
-Todos los dispositivos conectados a una red necesitan tener de una IP para poder comunicarse entre ellos, es así que surgen dos maneras para adquirir esta IP, de manera estática o de manera dinámica con DCHP. En el pasado, las IP se manejaban de manera estática, lo que significaba configurar manualmente una dirección IP para cada dispositivo. Sin embargo, en una red empresarial con miles de dispositivos, esto resultaba ser una tarea extremadamente extenuante. Así surgió DCHP, que permite la asignación automática de IP a los dispositivos dentro de una red LAN O WLAN. Normalmente, un router actúa como servidor DHCP que es proporcionado por la operadora de internet. Estas direcciones IP suelen expirar después de un cierto tiempo (lease time), lo que implica que no son fijas, debido a que pueden haber cambios de dispositivos dentro de la red por distintas razones. Sin embargo es posible reservar algunas IP para ciertos dispositivos específicos, como impresoras, utilizando su dirección física MAC.
+Todos los dispositivos conectados a una red necesitan tener de una IP para poder comunicarse entre ellos, es así que surgen dos maneras para adquirir esta IP, de manera estática o de manera dinámica con DCHP. En el pasado, las IP se manejaban de manera estática, lo que significaba configurar manualmente una dirección IP para cada dispositivo. Sin embargo, en una red empresarial con miles de dispositivos, esto resultaba ser una tarea extremadamente extenuante. Así surgió DCHP, que permite la asignación automática de IP a los dispositivos dentro de una red LAN O WLAN. Normalmente, un router actúa como servidor DHCP que es proporcionado por la operadora de internet. Estas direcciones IP suelen expirar después de un cierto tiempo (lease time), lo que implica que no son fijas, debido a que pueden haber cambios de dispositivos dentro de la red por distintas razones. Sin embargo es posible reservar algunas IP para ciertos dispositivos específicos, como impresoras, utilizando su dirección física MAC. [2] [4]
 
 En nuestro caso, el router que maneja las IP de los dispositivos conectados a la red de la casa Perez, esta configurado con DCHP, por lo que asignara a cada dispositivo una IP de manera dinámica.
 
@@ -32,10 +32,10 @@ Por otro lado la relación que hay entre el DCHP del router y servidor externo D
 
 ## REFERNCIAS
 
-“¿Qué es un servidor DNS? | IBM”. IBM - United States. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.ibm.com/es-es/topics/dns-server
+[1] “¿Qué es un servidor DNS? | IBM”. IBM - United States. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.ibm.com/es-es/topics/dns-server
 
-Enreta Services. 🟣 ¿Qué es DHCP? Para qué sirve y porqué es IMPORTANTE. (23 de febrero de 2022). Accedido el 17 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=0T2eA-01w9Y
+[2] Enreta Services. 🟣 ¿Qué es DHCP? Para qué sirve y porqué es IMPORTANTE. (23 de febrero de 2022). Accedido el 17 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=0T2eA-01w9Y
 
-Enreta Services. 🟣 ¿Qué es el DNS? Para qué sirve un servidor DNS? Tutorial BÁSICO. (7 de septiembre de 2021). Accedido el 17 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=t7EGv2I5FpM
+[3] Enreta Services. 🟣 ¿Qué es el DNS? Para qué sirve un servidor DNS? Tutorial BÁSICO. (7 de septiembre de 2021). Accedido el 17 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=t7EGv2I5FpM
 
-“Protocolo de configuraciÃ³n dinÃ¡mica de host (DHCP)”. Microsoft Learn: Build skills that open doors in your career. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://learn.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top
+[4] “Protocolo de configuraciÃ³n dinÃ¡mica de host (DHCP)”. Microsoft Learn: Build skills that open doors in your career. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://learn.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top
