@@ -12,7 +12,7 @@ El reto propuesto responde al modelo cliente-servidor. Este sencillo modelo cons
 
 fuente: YurikaH, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons
 
-## Implementación y costo
+## IMPLEMENTACIÓN Y COSTO
 
 Más allá de que la solución propuesta funcione, se debe tener en cuenta el costo (que asume el cliente) que implicaría la implementación, uso y mantenimiento de la red. Si hipotéticamente se utilizara una topología de red en malla, esta podría cumplir la tarea de comunicación de datos entre dispositivos y también con el servidor en otra red, no obstante, el costo de implementar esta topología implicaría un alto costo de instalación y posterior mantenimiento[1].Otras topología usadas en antaño, como la conexión en bus resultaban ineficientes para el objetivo propuesto en este reto, por lo que fueron descartadas.
 
