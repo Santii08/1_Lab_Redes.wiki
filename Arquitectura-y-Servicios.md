@@ -30,7 +30,7 @@ Por otro lado la relación que hay entre el DCHP del router y servidor externo D
 ![image](https://github.com/user-attachments/assets/b37f2d37-ca64-4d70-a2c3-90ebd4331112)
 
 
-## REFERNCIAS
+## REFERENCIAS
 
 [1] “¿Qué es un servidor DNS? | IBM”. IBM - United States. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.ibm.com/es-es/topics/dns-server
 
