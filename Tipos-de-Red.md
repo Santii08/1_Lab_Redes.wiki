@@ -1,3 +1,4 @@
+# WAN
 Podemos identificar el uso de 3 redes, desde las mas limitadas hasta las mas amplias. Sin embargo, la red mas amplia de la que hablamos es una red WAN ( Wide Area Network), que permite la conexión remota entre dispositivos a través de grandes distancias, incluso de varios kilómetros. En este contexto, la WAN conecta el servidor de Disney Plus, ubicado en una ubicación remota, con la casa de la familia Pérez. [1]
 
 ### ![image](https://github.com/user-attachments/assets/66fd273c-3d45-4754-9f87-d2ffd9ad9045)
@@ -13,7 +14,7 @@ Por otro lado, en cuanto a la segunda, una red WLAN es aquella que incluye dispo
 
 ### ![image](https://github.com/user-attachments/assets/2470f96d-7324-4b51-bfb0-69cb80736ccf)
 
-## REFERENCIAS
+## Referencias
 
 [1] “¿Qué tipos de redes informáticas existen? | tokioschool.com”. Tokio School. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://www.tokioschool.com/noticias/tipos-redes-informaticas/
 
