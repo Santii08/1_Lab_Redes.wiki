@@ -4,7 +4,7 @@ Una de las partes mas importantes en la resolución del reto fue la decisión de
 La conexiones realizadas en las redes locales fueron mediante un cable directo de cobre para la pc de escritorio, mientras que los demás elementos fueron conectados inalámbricamente. La conexión entre la red de la casa y la red del servidor es mediante Internet, por lo que 
 
 
-![Imagen red Local casa](https://github.com/user-attachments/assets/cfdbbffb-073b-4e0c-b5f2-a43e59348996)
-![Imagen. red Wan general](https://github.com/user-attachments/assets/ecd6a4d8-318c-4b7f-8a75-1b9bf69e9cc6)
+# ![Imagen red Local casa](https://github.com/user-attachments/assets/cfdbbffb-073b-4e0c-b5f2-a43e59348996)
+# ![Imagen. red Wan general](https://github.com/user-attachments/assets/ecd6a4d8-318c-4b7f-8a75-1b9bf69e9cc6)
 
 
