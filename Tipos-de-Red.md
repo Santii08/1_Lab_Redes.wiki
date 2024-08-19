@@ -4,7 +4,7 @@ Podemos identificar el uso de 3 redes, desde las mas limitadas hasta las mas amp
 En la siguiente imagen encontrar algunos de los simbolos que explica las conexiones LAN, WLAN y WAN. Los cuales podra evidenciar en nuestro proyecto de Cisco Packet Tracer
 
 ### ![image](https://github.com/user-attachments/assets/097a04e1-cbfa-40b1-a072-9bbad914cc8d)
-**Fig. 1.**Ejemplo grafico de tipos de red [3]
+**Fig. 1.** Ejemplo grafico de tipos de red [3]
 
 
 
