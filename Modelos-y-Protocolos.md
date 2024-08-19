@@ -17,5 +17,6 @@ En esta capa es donde las diversas aplicaciones, o en este caso la aplicación w
 ![](https://media.fs.com/images/community/upload/kindEditor/202106/08/siete-capas-de-modelo-osi-1623136242-cywGEI9RkM.png)  
 
 ## Referencias  
-[1] “¿Qué es el modelo OSI?| Ejemplos de modelos OSI | Cloudflare.” https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/
+[1] “¿Qué es el modelo OSI?| Ejemplos de modelos OSI | Cloudflare.” https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/  
+
 [2] Sheldon, “¿Cuál es la diferencia entre modelo OSI  y modelo TCP/IP? | Comunidad FS,” Knowledge. https://community.fs.com/es/article/tcpip-vs-osi-whats-the-difference-between-the-two-models.html
