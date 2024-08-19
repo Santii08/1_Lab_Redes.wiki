@@ -1,4 +1,4 @@
-## **Aplicación del modelo OSI**
+# **Aplicación del modelo OSI**
 ### **1. Capa Física**  
 En esta capa manejamos todos los dispositivos fisicos como cables, routers, modems y end devices como computadores laptops y smartphones.   
 ### **2. Capa de Enlace de Datos**   
@@ -14,5 +14,8 @@ Esta capa se encarga de transformar y traducir los datos para que puedan ser ent
 ### **7. Capa de Aplicación**  
 En esta capa es donde las diversas aplicaciones, o en este caso la aplicación web de Disney+ interactuan con la red, los dispositvos acceden a esta por medio de protocolos como HTTP y HTTPS.   
   
-### Referencias  
+![](https://media.fs.com/images/community/upload/kindEditor/202106/08/siete-capas-de-modelo-osi-1623136242-cywGEI9RkM.png)  
+
+## Referencias  
 [1] “¿Qué es el modelo OSI?| Ejemplos de modelos OSI | Cloudflare.” https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/
+[2] Sheldon, “¿Cuál es la diferencia entre modelo OSI  y modelo TCP/IP? | Comunidad FS,” Knowledge. https://community.fs.com/es/article/tcpip-vs-osi-whats-the-difference-between-the-two-models.html
