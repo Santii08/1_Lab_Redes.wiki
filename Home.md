@@ -5,6 +5,6 @@ En esta actividad de laboratorio, con nuestro equipo resolvimos el desafío rela
 # ![image](https://github.com/user-attachments/assets/1de39cc4-b5aa-4313-9fc6-d823ce253a8e)
 
 
-# Referencias
+### Referencias
 
 “Cisco Packet Tracer - Networking Simulation Tool”. Networking Academy. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://www.netacad.com/courses/packet-tracer
