@@ -9,6 +9,8 @@ Repasando el objetivo de la implementación, se busca que varios dispositivos en
 El reto propuesto responde al modelo cliente-servidor. Este sencillo modelo consiste de manera general en una máquina (cliente) que realiza una solicitud (query) a otra máquina (Servidor) y este devuelve una respuesta (response). Tanto la solicitud como la respuesta viajan a través de la red Internet. La siguiente imagen ilustra el modelo de forma sencilla
 
 ![Modelo cliente-servidor](https://upload.wikimedia.org/wikipedia/commons/9/9a/Modelo_Cliente-Servidor.png)
+fuente: YurikaH, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons
 
 ## Implementación y costo
+Más allá de que la solución propuesta funcione, se debe tener en cuenta el costo (que asume el cliente) que implicaría la implementación, uso y mantenimiento de la red. Si hipotéticamente se utilizara una topología de red en malla,
 
